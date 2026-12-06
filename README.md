@@ -3,6 +3,10 @@
 Project Echo transforms scattered meetings, emails, project documents, technical discussions, architecture decisions, and incident histories into a centralized, searchable, interconnected, and reusable organizational brain.
 
 ---
+# Prototype Link
+https://projectecho.ai.studio
+
+---
 
 ## Core Capabilities
 
